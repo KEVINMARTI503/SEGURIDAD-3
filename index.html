@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro - Sistema de Gestión Inteligente</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📋</text></svg>">
+</head>
+<body>
+    <div class="form-container">
+        <h1>✨ TaskFlow Pro</h1>
+        <p class="descripcion">Revoluciona tu productividad con nuestro sistema de gestión de tareas de última generación</p>
+        
+        <div class="botones-principales">
+            <a href="login.html" class="boton-principal">🚀 Iniciar Sesión</a>
+            <a href="registro.html" class="boton-principal">⭐ Registrarse</a>
+        </div>
+        
+        <div class="caracteristicas">
+            <h3>🎯 Características Premium:</h3>
+            <ul>
+                <li>✅ Gestión inteligente de tareas con IA</li>
+                <li>🔐 Seguridad de nivel empresarial</li>
+                <li>📱 Verificación biométrica avanzada</li>
+                <li>💾 Sincronización en tiempo real</li>
+                <li>🎨 Interfaz adaptativa y moderna</li>
+                <li>📊 Analytics y reportes detallados</li>
+                <li>🌙 Modo oscuro automático</li>
+                <li>⚡ Rendimiento ultra-rápido</li>
+            </ul>
+        </div>
+        
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Usuarios Activos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">99.9%</div>
+                <div class="stat-label">Uptime</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Soporte</div>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+            padding: 20px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border-radius: 16px;
+            border: 1px solid rgba(102, 126, 234, 0.2);
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 15px 10px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+        }
+        
+        .stat-number {
+            font-size: 1.8em;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.85em;
+            color: #6b7280;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        @media (max-width: 480px) {
+            .stats-container {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            
+            .stat-number {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</body>
+</html>
+
